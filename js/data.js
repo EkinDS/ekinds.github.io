@@ -7,8 +7,21 @@ const portfolioData = {
     location: "Ankara, Turkey",
     linkedin: "https://linkedin.com/in/ekinuyumaz"
   },
-  summary: "A game developer with 7+ years of experience in Unity and C# building mobile games across diverse genres. Contributed to 100+ games, several surpassing millions of downloads. Skilled in gameplay implementation, optimization, testing, and LiveOps.",
+  summary: "A game developer with 7+ years of experience in Unity and C# building mobile games across diverse genres. Contributed to 100+ games, several surpassing millions of downloads. Skilled in gameplay implementation, optimization, testing, tool development and LiveOps.",
   experience: [
+      {
+          position: "Game Developer",
+          company: "Warlock Arts",
+          period: "09/2018 - 10/2019",
+          location: "Ankara, Turkey",
+          responsibilities: [
+              "Developed prototype clones of well-known titles such as Guitar Hero and Slime Rancher for PC using Unity and C#.",
+              "Prototyped mobile clones of Bubble Shooter, Brick Breaker, and Words of Wonders using Unity and C#."
+          ],
+          links: [
+              "https://www.warlockarts.com/"
+          ]
+      },
     {
       position: "Game Developer",
       company: "APPS",
@@ -22,6 +35,7 @@ const portfolioData = {
         {
           name: "Fashion Battle",
           description: "A styling game where players compete to create the best combination of outfits and accessories.",
+          icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/e0/50/30e050cc-a97f-6541-f955-dabfbe65bd0b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           platforms: ["Unity", "C#", "Android", "iOS"],
           downloads: "115M+",
           contributions: [
@@ -38,6 +52,7 @@ const portfolioData = {
         {
           name: "Drill and Collect",
           description: "A resource-management game built around drilling mechanics and item collection.",
+          icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/88/45/3f8845e6-c185-57fa-e33f-c569991dff5e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           platforms: ["Unity", "C#", "Android", "iOS"],
           downloads: "15M+",
           contributions: [
@@ -55,6 +70,7 @@ const portfolioData = {
         {
           name: "Harvest Hustle",
           description: "A farm resource management game (in development).",
+          icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/b1/c6/64b1c665-6f02-8a09-9bab-ac226f986a14/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           platforms: ["Unity", "C#", "Android", "iOS"],
           contributions: [
             "Built a modular architecture using SOAP (ScriptableObject Architectural Pattern)",
@@ -70,6 +86,7 @@ const portfolioData = {
         {
           name: "Trivia Race 3D",
           description: "A competitive racing and trivia game.",
+          icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/c1/47/82c14735-50fd-a505-6559-38aca77d3818/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
           platforms: ["Unity", "C#", "Android", "iOS"],
           downloads: "10M+",
           contributions: [
@@ -92,6 +109,7 @@ const portfolioData = {
         {
           name: "Detectives & Puzzles",
           description: "A jigsaw puzzle game, awarded Best Indie Game by Google Play Store.",
+          icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/48/0f/e6/480fe6c9-97f5-e3f0-9a4e-4ac38084ec56/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-85-220.png/512x512bb.jpg",
           platforms: ["Unity", "C#", "Android", "iOS"],
           contributions: [
             "Implemented the main jigsaw puzzle mechanic",
@@ -101,19 +119,6 @@ const portfolioData = {
             "https://apps.apple.com/us/app/detective-puzzles-mystery/id1497671053"
           ]
         }
-      ]
-    },
-    {
-      position: "Game Developer",
-      company: "Warlock Arts",
-      period: "09/2018 - 10/2019",
-      location: "Ankara, Turkey",
-      responsibilities: [
-        "Developed prototype clones of well-known titles such as Guitar Hero and Slime Rancher for PC using Unity and C#.",
-        "Prototyped mobile clones of Bubble Shooter, Brick Breaker, and Words of Wonders using Unity and C#."
-      ],
-      links: [
-        "https://www.warlockarts.com/"
       ]
     }
   ],
@@ -132,12 +137,13 @@ const portfolioData = {
       "Assembly Definitions",
       "SDK Integration",
       "Cinemachine",
-      "SOAP (ScriptableObject Architectural Pattern)",
+      "SOAP (Scriptable Object Architectural Pattern)",
       "URP",
       "Optimization",
       "Analytics",
       "A/B Testing",
-      "Agile Development"
+      "Agile Development", 
+        "Photon PUN"
     ],
     programming_languages: ["C#", "Java", "C++"],
     tools: ["Unity", "Rider", "Slack", "Sourcetree", "ChatGPT"],

@@ -9,7 +9,7 @@ const formatLabel = (key) => {
     case "platforms":
       return "Platforms";
     case "web_tools":
-      return "Web & LiveOps Tools";
+      return "Web Tools";
     default:
       return key;
   }
@@ -36,12 +36,8 @@ const renderHero = (data) => {
   if (nameEl) nameEl.textContent = name;
   if (heroSummaryEl) heroSummaryEl.textContent = summary;
 
-  const emailLink = document.getElementById("contact-email");
   const linkedinLink = document.getElementById("contact-linkedin");
-  if (emailLink) {
-    emailLink.href = `mailto:${contact.email}`;
-    emailLink.textContent = "Get in touch";
-  }
+
   if (linkedinLink) {
     linkedinLink.href = contact.linkedin;
   }
@@ -50,22 +46,8 @@ const renderHero = (data) => {
   if (!heroHighlights) return;
 
   const highlights = [
-    {
-      label: "Location",
-      value: contact.location
-    },
-    {
-      label: "Games Shipped",
-      value: "100+ mobile titles"
-    },
-    {
-      label: "Top Downloads",
-      value: "115M+ players"
-    },
-    {
-      label: "Focus Areas",
-      value: "Gameplay | LiveOps | Optimization"
-    }
+
+
   ];
 
   highlights.forEach((item) => {
@@ -146,14 +128,31 @@ const renderProjects = (data) => {
 
     const header = document.createElement("div");
     header.className = "card-header";
+
+    const headerText = document.createElement("div");
+    headerText.className = "project-header-text";
+    if (project.icon) {
+      header.classList.add("project-header");
+
+      const iconWrapper = document.createElement("div");
+      iconWrapper.className = "project-icon";
+      const iconImg = document.createElement("img");
+      iconImg.src = project.icon;
+      iconImg.alt = `${project.name} icon`;
+      iconImg.loading = "lazy";
+      iconWrapper.appendChild(iconImg);
+      header.appendChild(iconWrapper);
+    }
+
     const title = document.createElement("h3");
     title.textContent = project.name;
     const subtitle = document.createElement("span");
     subtitle.className = "card-subtitle";
     subtitle.textContent = project.description;
 
-    header.appendChild(title);
-    header.appendChild(subtitle);
+    headerText.appendChild(title);
+    headerText.appendChild(subtitle);
+    header.appendChild(headerText);
 
     card.appendChild(header);
 
