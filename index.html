@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekin Uyumaz | Game Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-accent" aria-hidden="true"></div>
+  <header class="hero section" id="top">
+    <div class="hero-content container">
+      <div class="hero-intro component">
+        <p class="eyebrow" id="title"></p>
+        <h1 id="name"></h1>
+        <p class="hero-summary" id="hero-summary"></p>
+        <div class="hero-actions">
+          <a class="primary-action" id="contact-email" href="#" target="_blank" rel="noopener">Get in touch</a>
+          <a class="secondary-action" id="contact-linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-highlights component" id="hero-highlights"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="summary" class="section">
+      <div class="container component">
+        <div class="section-header">
+          <span class="section-eyebrow">Overview</span>
+          <h2>Professional Summary</h2>
+        </div>
+        <p id="summary-text"></p>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header component">
+          <span class="section-eyebrow">Timeline</span>
+          <h2>Experience</h2>
+        </div>
+        <div class="cards-grid" id="experience-list"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header component">
+          <span class="section-eyebrow">Spotlight</span>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="cards-grid" id="project-list"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container component">
+        <div class="section-header">
+          <span class="section-eyebrow">Toolbox</span>
+          <h2>Skills</h2>
+        </div>
+        <div class="skills-grid" id="skills-list"></div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container component">
+        <div class="section-header">
+          <span class="section-eyebrow">Academics</span>
+          <h2>Education</h2>
+        </div>
+        <div class="education-card component" id="education-card"></div>
+      </div>
+    </section>
+
+    <section id="awards" class="section">
+      <div class="container component">
+        <div class="section-header">
+          <span class="section-eyebrow">Recognition</span>
+          <h2>Awards</h2>
+        </div>
+        <div class="cards-grid" id="awards-list"></div>
+      </div>
+    </section>
+
+    <section id="languages" class="section">
+      <div class="container component">
+        <div class="section-header">
+          <span class="section-eyebrow">Communication</span>
+          <h2>Languages</h2>
+        </div>
+        <ul class="language-list" id="language-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section">
+    <div class="container component">
+      <p>Let's build engaging worlds together.</p>
+      <div class="footer-contact">
+        <a class="footer-link" id="footer-email" href="#" target="_blank" rel="noopener"></a>
+        <span class="separator">|</span>
+        <a class="footer-link" id="footer-phone" href="#"></a>
+        <span class="separator">|</span>
+        <a class="footer-link" id="footer-location" href="#"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
